@@ -1,0 +1,4 @@
+- [ ] Update Students.jsx to display student data using StudentTable component
+- [ ] Create src/data/subjectsData.js with sample subjects data
+- [ ] Update Subjects.jsx to display subjects data in a simple table
+- [ ] Update Settings.jsx with simple settings UI (theme toggle, notifications)
